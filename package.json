@@ -1,0 +1,17 @@
+{
+  "name": "ps2-studio-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-platform-independent PS2-style video production engine",
+  "type": "module",
+  "bin": {
+    "ps2studio": "./src/cli.js"
+  },
+  "scripts": {
+    "validate": "node ./src/cli.js validate ./examples/first-video/project.json",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
