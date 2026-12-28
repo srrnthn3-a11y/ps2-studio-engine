@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "name": "First PS2 Scene",
+  "output": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration": 4
+  },
+  "style": {
+    "profile": "ps2",
+    "textureResolution": 128,
+    "geometry": "low-poly",
+    "lighting": "vertex-lit",
+    "fog": true
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "duration": 4,
+      "environment": "test-room",
+      "camera": {
+        "movement": "slow-push-in"
+      },
+      "character": {
+        "id": "starter-character",
+        "animation": "idle"
+      }
+    }
+  ],
+  "narration": {
+    "text": "Welcome to the first scene.",
+    "audio": null
+  },
+  "subtitles": [
+    {
+      "start": 0.2,
+      "end": 1.7,
+      "text": "Welcome to the"
+    },
+    {
+      "start": 1.7,
+      "end": 3.2,
+      "text": "first scene."
+    }
+  ]
+}
