@@ -12,17 +12,42 @@ Create cinematic, low-poly scenes, animate reusable characters, add narration an
 - **Modular:** scenes, characters, animation, audio, subtitles, and rendering remain separate components.
 - **Small, testable releases:** build a working vertical-video MVP before expanding.
 
-## Planned MVP
+## Current implementation
+
+The first implementation milestone includes:
+- A versioned JSON project format.
+- A Node.js command-line validator.
+- Portrait output checks.
+- Scene-duration checks.
+- Mandatory subtitle and timestamp checks.
+- A sample 9:16 project and automated validation tests.
+
+## Run locally
+
+Requires Node.js 20 or newer.
+
+```bash
+npm test
+npm run validate
+```
+
+Or validate another project:
+
+```bash
+node src/cli.js validate path/to/project.json
+```
+
+## Roadmap
 
 1. Create a reusable PS2-style scene and character.
-2. Animate scenes from a simple, documented project format.
+2. Animate scenes from the project format.
 3. Add narration and automatically timed subtitles.
-4. Validate subtitle timing, readability, and safe-area placement.
+4. Validate subtitle synchronization, readability, and safe-area placement.
 5. Render a vertical 9:16 MP4.
 
-## Planned technology direction
+## Technology direction
 
-The initial implementation will evaluate TypeScript/Node.js, a browser-based composition layer, Three.js for 3D scenes, and FFmpeg for final media processing. Exact dependencies will be confirmed during the first implementation milestone.
+The core CLI currently uses Node.js built-ins only. The rendering stack will be selected after a small environment test; browser-based rendering, Three.js, and FFmpeg remain candidates rather than mandatory dependencies.
 
 ## Documentation
 
@@ -33,4 +58,4 @@ The initial implementation will evaluate TypeScript/Node.js, a browser-based com
 
 ## Status
 
-**Phase 0 — project foundation.** No production engine has been implemented yet.
+**Phase 1 — project format and validation implemented.** Rendering is not implemented yet.
