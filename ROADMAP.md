@@ -4,16 +4,21 @@
 - [x] Create the GitHub repository.
 - [x] Define project purpose and core requirements.
 - [x] Establish AI-platform-independent contributor instructions.
-- [ ] Inspect the reference project's architecture and license before borrowing any code.
-- [ ] Confirm the first implementation stack with a tiny render test.
+- [x] Verify the reference repository's MIT license and review its public-facing architecture.
+- [x] Keep this project clean-room: implement original code and project formats; do not copy reference source, API design, or documentation.
+- [x] Select Node.js built-ins for the initial CLI foundation.
+- [ ] Test rendering options on the intended development environment.
 
 ## Phase 1 — First vertical slice
-- [ ] Define and validate a versioned project JSON format.
+- [x] Define a versioned project JSON format.
+- [x] Validate project settings, portrait output, scene durations, and mandatory subtitle timing.
+- [x] Add a sample vertical project and automated validation tests.
+- [ ] Run the test suite in the development environment.
 - [ ] Create one PS2-style test environment.
 - [ ] Create one reusable low-poly character.
 - [ ] Animate a short scene from project data.
 - [ ] Add narration audio.
-- [ ] Generate/import and validate mandatory subtitles.
+- [ ] Generate/import and validate subtitle readability and safe-area placement.
 - [ ] Render a 9:16 MP4 and verify the output.
 
 ## Phase 2 — Production essentials
